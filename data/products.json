@@ -1,0 +1,34 @@
+[
+  {
+    "id": "jaket-parasut",
+    "name": "Jaket Parasut - Jaket Windbreker - jaket casual pria dan wanita - jaket outdoor",
+    "price": 64300,
+    "category": "Jaket",
+    "badge": "Best Seller",
+    "image": "images/jaket 1.jpeg",
+    "images": [
+      "images/jaket 1.jpeg",
+      "images/jaket 2.jpeg",
+      "images/jaket 3.jpeg",
+      "images/jaket 4.jpeg",
+      "images/jaket 5.jpeg"
+    ],
+    "description": "Jaket parasut stylish yang ringan dan anti angin, cocok untuk pria dan wanita dalam tampilan casual maupun outdoor.",
+    "colors": ["Hitam", "Navy", "Army", "Maroon"],
+    "sizesPricing": {
+      "S": { "price1": 64300, "price2": 59300 },
+      "M": { "price1": 64300, "price2": 59300 },
+      "L": { "price1": 69300, "price2": 62300 },
+      "XL": { "price1": 71300, "price2": 62300 },
+      "XXL": { "price1": 81300, "price2": 65300 },
+      "XXXL": { "price1": 86300, "price2": 70300 }
+    },
+    "sizeDetails": [
+      { "size": "S", "panjang": 63, "lingkar": "100-102", "berat": "40-45" },
+      { "size": "M", "panjang": 65, "lingkar": "102-112", "berat": "45-50" },
+      { "size": "L", "panjang": 68, "lingkar": "108-114", "berat": "50-55" },
+      { "size": "XL", "panjang": 70, "lingkar": "114-118", "berat": "55-60" }
+    ],
+    "stock": 50
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "DKI Jakarta",
+    "regencies": [
+      {
+        "name": "Jakarta Selatan",
+        "districts": [
+          { "name": "Kebayoran Baru", "villages": ["Gandaria Utara", "Senayan", "Pulo"] },
+          { "name": "Setiabudi", "villages": ["Karet", "Menteng Atas", "Kuningan Timur"] }
+        ]
+      },
+      {
+        "name": "Jakarta Timur",
+        "districts": [
+          { "name": "Cakung", "villages": ["Penggilingan", "Pulo Gebang", "Jatinegara"] },
+          { "name": "Duren Sawit", "villages": ["Pondok Bambu", "Klender", "Malaka Jaya"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Jawa Barat",
+    "regencies": [
+      {
+        "name": "Kota Bandung",
+        "districts": [
+          { "name": "Coblong", "villages": ["Dago", "Lebakgede", "Sekeloa"] },
+          { "name": "Sukajadi", "villages": ["Pasteur", "Cipedes", "Sukabungah"] }
+        ]
+      },
+      {
+        "name": "Kabupaten Bogor",
+        "districts": [
+          { "name": "Cibinong", "villages": ["Pabuaran", "Nanggewer", "Pakansari"] },
+          { "name": "Cileungsi", "villages": ["Cileungsi", "Limusnunggal", "Mekarsari"] }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Banten",
+    "regencies": [
+      {
+        "name": "Kota Tangerang Selatan",
+        "districts": [
+          { "name": "Pamulang", "villages": ["Pamulang Barat", "Pondok Cabe Udik", "Bambu Apus"] },
+          { "name": "Serpong", "villages": ["Rawa Buntu", "Ciater", "Lengkong Gudang"] }
+        ]
+      }
+    ]
+  }
+]

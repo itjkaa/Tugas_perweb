@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <title>Login Admin - UrbanFleece</title>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20260521">
+  <script src="../assets/js/config.js?v=20260521"></script>
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <a class="brand" href="../index.html"><span class="brand-mark">UF</span><span>UrbanFleece Admin</span></a>
+    <h1>Masuk Admin</h1>
+    <p class="muted">Password default ada di <strong>assets/js/config.js</strong>.</p>
+    <form id="loginForm" class="field">
+      <label for="password">Password</label>
+      <input id="password" type="password" required placeholder="Masukkan password">
+      <button class="btn blue" type="submit">Login</button>
+      <p id="loginMessage" class="muted"></p>
+    </form>
+  </main>
+  <script>
+    document.querySelector("#loginForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (document.querySelector("#password").value === window.STORE_CONFIG.adminPassword) {
+        sessionStorage.setItem("urbanfleece_admin", "true");
+        location.href = "index.html";
+      } else {
+        document.querySelector("#loginMessage").textContent = "Password belum cocok.";
+      }
+    });
+  </script>
+</body>
+</html>
