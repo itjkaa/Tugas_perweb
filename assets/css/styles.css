@@ -52,12 +52,23 @@ button, input, select, textarea { font: inherit; }
 .brand-mark {
   width: 34px;
   height: 34px;
-  display: grid;
-  place-items: center;
-  color: var(--ink);
-  background: var(--lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
   border: 2px solid rgba(255, 255, 255, .8);
-  border-radius: 8px;
+  border-radius: 10px;
+}
+.brand-mark {
+  width: 44px;
+  height: 44px;
+}
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 .links {
   display: flex;
